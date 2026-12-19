@@ -1,0 +1,18 @@
+{
+  "height_px": 76083.914737463,
+  "width_px": 69493.04471755028,
+  "aspect_ratio": 6144.334433317184,
+  "skewness": 5126.873091936111,
+  "kurtosis": 4669.874345779419,
+  "mean_intensity": 4289.700875759125,
+  "p90_intensity": 4034.9974467754364,
+  "std_intensity": 3653.7577695846558,
+  "edge_density": 3211.8486433029175,
+  "p10_intensity": 3192.5121445655823,
+  "glcm_correlation": 2605.006710767746,
+  "median_intensity": 2521.631407737732,
+  "glcm_contrast": 2463.0483124256134,
+  "glcm_homogeneity": 1951.873245716095,
+  "glcm_energy": 1932.043569803238,
+  "dark_fraction": 1931.034025669098
+}

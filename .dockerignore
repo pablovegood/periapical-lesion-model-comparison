@@ -1,0 +1,17 @@
+.git/
+.venv/
+.idea/
+__pycache__/
+*.pyc
+
+Panoramic radiographs with periapical lesions Dataset/
+
+outputs/checkpoints/
+outputs/crops/
+outputs/features/
+outputs/features_extended/
+outputs/logs/
+outputs/old_attention_cnn_incomplete/
+outputs/old_prototree_invalid/
+
+*.docx

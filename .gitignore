@@ -1,0 +1,26 @@
+# Environment
+.venv/
+.idea/
+__pycache__/
+*.pyc
+
+# Raw dataset (8+ GB, publicly available separately, see README)
+Panoramic radiographs with periapical lesions Dataset/
+
+# Large or regenerable pipeline artifacts (rebuilt by running the pipeline, see README)
+outputs/checkpoints/
+outputs/crops/
+outputs/features/
+outputs/features_extended/
+outputs/logs/
+
+# Abandoned experiment runs
+outputs/old_attention_cnn_incomplete/
+outputs/old_prototree_invalid/
+
+# Thesis document (not part of the code repository)
+*.docx
+
+# OS junk
+.DS_Store
+Thumbs.db
